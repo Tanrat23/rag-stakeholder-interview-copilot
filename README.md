@@ -1,1 +1,1 @@
-# rag-stakeholder-interview-copilot
+# Real-Time RAG-Assisted Copilot for Stakeholder Interviews
