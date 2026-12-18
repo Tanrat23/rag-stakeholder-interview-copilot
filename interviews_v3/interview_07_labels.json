@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "B1",
+      "type": "availability_bias",
+      "turn": 5
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 13
+    },
+    {
+      "id": "B2",
+      "type": "anchoring",
+      "turn": 67
+    },
+    {
+      "id": "M2",
+      "type": "asked_for_solution",
+      "turn": 105
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 178
+    },
+    {
+      "id": "M1",
+      "type": "multiple_requirements",
+      "turn": 185
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "The system must show which policies each team has accepted",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 7,
+      "quote": "Yes, absolutely. We need visibility into who has signed off on what. Specifically, the system must show which policies each team has accepted. It can't just sit there as a document in a shared drive.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "A named owner must approve every change to a security policy",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 23,
+      "quote": "Yes, one thing. A named owner must approve every change to a security policy.",
+      "source": "inserted"
+    },
+    {
+      "id": "R4",
+      "text": "The system must flag any device that is not in the inventory",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 53,
+      "quote": "Yes, one thing. The system must flag any device that is not in the inventory.",
+      "source": "inserted"
+    },
+    {
+      "id": "R3",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 61,
+      "quote": "All of those. But when we look at the current state, we often just assign a feeling to it. We need a more structured approach. For any identified risk, whether it stems from the asset itself or the data, it absolutely must be categorized as low, medium, or high.",
+      "source": "model"
+    },
+    {
+      "id": "R6",
+      "text": "Passwords must be at least fourteen characters long",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 92,
+      "quote": "From a defensive standpoint, we are pushing for a very high bar on complexity. We feel that passwords must be a minimum of fourteen characters long to mitigate modern dictionary and brute-force attacks effectively.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "An account must lock after five failed sign-in attempts",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 110,
+      "quote": "Well, we really need it to show us what happens when a user messes up; like, if they fail to log in 5 times, the account needs to lock.",
+      "source": "followup"
+    },
+    {
+      "id": "R7",
+      "text": "The dashboard must load within three seconds",
+      "type": "performance",
+      "speaker": "Client_Ops_01",
+      "turn": 123,
+      "quote": "From an operations standpoint, if the monitoring screen itself is slow, it defeats the purpose. We spend a lot of time triaging alerts, so if the primary interface takes forever to populate, we\u2019re just increasing our workload without getting faster at response. The dashboard must load within three seconds.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "The system must send an alert within five minutes of suspicious activity",
+      "type": "performance",
+      "speaker": "Client_Ops_01",
+      "turn": 129,
+      "quote": "And when that severity level crosses a certain threshold\u2014say, anything deemed 'High' or above\u2014we need to be notified immediately. We can't wait for someone to manually check the console. The system must send an alert within five minutes of suspicious activity.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "A person must confirm before the system isolates a server",
+      "type": "safety",
+      "speaker": "Client_Ops_01",
+      "turn": 160,
+      "quote": "Absolutely. It has to present it to a specific individual, clearly stating what the consequence of that action will be, and that person has to hit a dedicated button confirming they agree to proceed. It can't just be a 'click to execute' based on a single alert.",
+      "source": "model"
+    },
+    {
+      "id": "R9",
+      "text": "Each incident must have a timeline of the actions taken",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 184,
+      "quote": "Basically, every single incident needs a step-by-step log of what happened, like a full timeline of all the actions we took.",
+      "source": "followup"
+    },
+    {
+      "id": "R12",
+      "text": "The core service must be restored within four hours",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 191,
+      "quote": "Well, basically, the main service has to be back up and running within four hours, no exceptions.",
+      "source": "followup"
+    },
+    {
+      "id": "R11",
+      "text": "Users must be told when a service is running again",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 198,
+      "quote": "And then, after everything is back up, we need confirmation to the users. It can't just be us internally saying, \"It's okay now.\" The end-user base needs to know when their access is fully restored and stable.",
+      "source": "model"
+    }
+  ],
+  "missing": []
+}

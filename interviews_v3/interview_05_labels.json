@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "B2",
+      "type": "framing_effect",
+      "turn": 16
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 22
+    },
+    {
+      "id": "B1",
+      "type": "optimism_bias",
+      "turn": 30
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 42
+    },
+    {
+      "id": "M1",
+      "type": "missed_tacit_assumption",
+      "turn": 74
+    },
+    {
+      "id": "M2",
+      "type": "multiple_requirements",
+      "turn": 76
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "The system must show which policies each team has accepted",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 5,
+      "quote": "Yes, one thing. The system must show which policies each team has accepted.",
+      "source": "inserted"
+    },
+    {
+      "id": "R2",
+      "text": "A named owner must approve every change to a security policy",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 11,
+      "quote": "There must be a designated individual, a specific person, who has to formally rubber-stamp any modification to a security policy before it goes live.",
+      "source": "model"
+    },
+    {
+      "id": "R3",
+      "text": "Every asset must have a named owner",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 26,
+      "quote": "Yes, one thing. Every asset must have a named owner.",
+      "source": "inserted"
+    },
+    {
+      "id": "R4",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 29,
+      "quote": "We do look at them, but the methodology is inconsistent. Sometimes it's based on the likelihood of a hack, sometimes it's based on the potential financial fallout. We need a structured way to assign a severity level to every identified threat. For instance, we need the system to categorize every risk as either low, medium, or high.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "A session must end after fifteen minutes without activity",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 44,
+      "quote": "Well, the rule is that if nobody touches anything for fifteen minutes, the session just cuts off.",
+      "source": "followup"
+    },
+    {
+      "id": "R6",
+      "text": "An account must lock after five failed sign-in attempts",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 46,
+      "quote": "Yeah, if someone tries to get in wrong five times, the account locks up.",
+      "source": "followup"
+    },
+    {
+      "id": "R8",
+      "text": "Logs must be kept for twelve months",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 61,
+      "quote": "Yes, one thing. Logs must be kept for twelve months.",
+      "source": "inserted"
+    },
+    {
+      "id": "R7",
+      "text": "The system must send an alert within five minutes of suspicious activity",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 69,
+      "quote": "If the indicators point towards a serious breach or compromise, the notification must be delivered within five minutes of the system flagging the behavior.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "The system must notify the security lead by text message for critical incidents",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 80,
+      "quote": "Yeah, for anything that looks major, we need the security lead to get a text from the system within 5 minutes.",
+      "source": "followup"
+    },
+    {
+      "id": "R9",
+      "text": "Each incident must have a timeline of the actions taken",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 91,
+      "quote": "Yes, one thing. Each incident must have a timeline of the actions taken.",
+      "source": "inserted"
+    },
+    {
+      "id": "R11",
+      "text": "A report must be produced after every serious incident",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 99,
+      "quote": "Yeah, basically. After any major incident, we absolutely need a report that maps out everything that happened, like at least 72 hours prior.",
+      "source": "followup"
+    },
+    {
+      "id": "R12",
+      "text": "Users must be told when a service is running again",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 104,
+      "quote": "We need a clear notification mechanism. Once the remediation is complete and the affected services are live again, the affected users need to be informed that the service is functioning normally.",
+      "source": "model"
+    }
+  ],
+  "missing": []
+}

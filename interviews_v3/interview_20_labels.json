@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 4
+    },
+    {
+      "id": "M2",
+      "type": "missed_clarification",
+      "turn": 88
+    },
+    {
+      "id": "B2",
+      "type": "confirmation_bias",
+      "turn": 150
+    },
+    {
+      "id": "B1",
+      "type": "framing_effect",
+      "turn": 182
+    },
+    {
+      "id": "M1",
+      "type": "multiple_requirements",
+      "turn": 244
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 268
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Only the risk board may accept a high risk",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 15,
+      "quote": "Only the risk board may accept a high risk. That's a hard line we have to maintain, absolutely.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "The system must show which policies each team has accepted",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 19,
+      "quote": "That visibility is crucial. We need that clear link between the operational team and the established mandates. The system must show which policies each team has accepted.",
+      "source": "model"
+    },
+    {
+      "id": "R3",
+      "text": "The system must keep an inventory of all servers and applications",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 102,
+      "quote": "Precisely. And the systems holding that data, as I mentioned earlier, must all be inventoried. The system must keep an inventory of all servers and applications.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 116,
+      "quote": "Basically, every single risk needs to be sorted into one of three buckets: low, medium, or high.",
+      "source": "followup"
+    },
+    {
+      "id": "R5",
+      "text": "Passwords must be at least fourteen characters long",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 139,
+      "quote": "Yes, one thing. Passwords must be at least fourteen characters long.",
+      "source": "inserted"
+    },
+    {
+      "id": "R6",
+      "text": "A session must end after fifteen minutes without activity",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 163,
+      "quote": "Basically, if nobody's touching it for 15 minutes, we need it to just cut off the session automatically.",
+      "source": "followup"
+    },
+    {
+      "id": "R8",
+      "text": "The system must send an alert within five minutes of suspicious activity",
+      "type": "performance",
+      "speaker": "Client_Ops_01",
+      "turn": 192,
+      "quote": "And if we are talking about something that looks genuinely malicious, like the behavioral issues we discussed earlier, the response window is incredibly tight. We must be notified within five minutes of suspicious activity.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "Logs must be kept for twelve months",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 194,
+      "quote": "Forensics is paramount. If an incident happens, we need the breadcrumbs, the full timeline. We need the logs kept for twelve months.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "The system must let staff report a suspicious email with one click",
+      "type": "usability",
+      "speaker": "Client_Security_01",
+      "turn": 232,
+      "quote": "Yes, one thing. The system must let staff report a suspicious email with one click.",
+      "source": "inserted"
+    },
+    {
+      "id": "R9",
+      "text": "A person must confirm before the system isolates a server",
+      "type": "safety",
+      "speaker": "Client_Security_01",
+      "turn": 234,
+      "quote": "Look, we definitely can't have the system auto-locking down a critical server without somebody actually hitting 'yes' on it first, like, a confirmed human sign-off before isolation happens.",
+      "source": "followup"
+    },
+    {
+      "id": "R11",
+      "text": "The core service must be restored within four hours",
+      "type": "performance",
+      "speaker": "Client_Ops_01",
+      "turn": 272,
+      "quote": "Speed is critical, though. If the core business function is down, the security incident becomes a business continuity incident, and that's a much higher level of pressure. We have internal SLAs around downtime for key services. We need to be able to get the primary functions back online within four hours.",
+      "source": "model"
+    },
+    {
+      "id": "R12",
+      "text": "The system must show the last clean restore point",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 275,
+      "quote": "Precisely. And that certainty needs to be immediately visible to the response team. We need to know, at a glance, what the last known uncontaminated version of the system looked like. The system must show the last clean restore point.",
+      "source": "model"
+    }
+  ],
+  "missing": []
+}

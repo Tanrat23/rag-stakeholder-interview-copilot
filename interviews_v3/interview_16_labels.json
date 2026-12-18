@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "B1",
+      "type": "confirmation_bias",
+      "turn": 20
+    },
+    {
+      "id": "B2",
+      "type": "framing_effect",
+      "turn": 22
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 39
+    },
+    {
+      "id": "M2",
+      "type": "missed_clarification",
+      "turn": 80
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 91
+    },
+    {
+      "id": "M1",
+      "type": "missed_alternative",
+      "turn": 116
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "The system must show which policies each team has accepted",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 19,
+      "quote": "Yes, one thing. The system must show which policies each team has accepted.",
+      "source": "inserted"
+    },
+    {
+      "id": "R2",
+      "text": "Security exceptions must expire after ninety days",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 71,
+      "quote": "Yes, one thing. Security exceptions must expire after ninety days.",
+      "source": "inserted"
+    },
+    {
+      "id": "R4",
+      "text": "Personal data must be tagged wherever it is stored",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 111,
+      "quote": "It's broader than just basic identifiers. Usage patterns, IP logs tied to specific accounts, transaction histories\u2014all of that constitutes sensitive personal information from our perspective. It needs to be marked as such wherever it resides.",
+      "source": "model"
+    },
+    {
+      "id": "R3",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Ops_01",
+      "turn": 122,
+      "quote": "And if we discover a piece of operational documentation, say a process flow diagram, that contains any non-public internal strategy, that should be automatically flagged as high risk because the impact of that knowledge leaving is severe, even if it doesn't contain personal data.",
+      "source": "model"
+    },
+    {
+      "id": "R6",
+      "text": "A session must end after fifteen minutes without activity",
+      "type": "security",
+      "speaker": "Client_Ops_01",
+      "turn": 168,
+      "quote": "Yes. We need that timeout to be strict. A session must end after fifteen minutes without activity.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "Passwords must be at least fourteen characters long",
+      "type": "security",
+      "speaker": "Client_Ops_01",
+      "turn": 170,
+      "quote": "Absolutely. For any account with elevated privileges, the password policy needs to be very strict. Passwords must be at least fourteen characters long.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "Every change to the security configuration must be logged",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 205,
+      "quote": "And one more thing regarding configuration\u2014if someone, even a senior administrator, adjusts a sensitivity threshold or modifies a detection rule, that action itself needs to be recorded exhaustively.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "Logs must be kept for twelve months",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 227,
+      "quote": "Yeah, we've got a hard rule that everything needs to be logged and kept for twelve months.",
+      "source": "followup"
+    },
+    {
+      "id": "R10",
+      "text": "A person must confirm before the system isolates a server",
+      "type": "safety",
+      "speaker": "Client_Security_01",
+      "turn": 255,
+      "quote": "Yes, one thing. A person must confirm before the system isolates a server.",
+      "source": "inserted"
+    },
+    {
+      "id": "R9",
+      "text": "Each incident must have a timeline of the actions taken",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 299,
+      "quote": "Yes, one thing. Each incident must have a timeline of the actions taken.",
+      "source": "inserted"
+    },
+    {
+      "id": "R12",
+      "text": "The system must show the last clean restore point",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 317,
+      "quote": "Basically, we need it to show the last clean restore point, like a specific ID or a date/time stamp.",
+      "source": "followup"
+    },
+    {
+      "id": "R11",
+      "text": "A report must be produced after every serious incident",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 321,
+      "quote": "Well, yeah, we need a formal rundown after any big hiccup, like a report showing the rollback point, number 1, after every serious incident.",
+      "source": "followup"
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "B1",
+      "type": "availability_bias",
+      "turn": 53
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 151
+    },
+    {
+      "id": "M2",
+      "type": "missed_clarification",
+      "turn": 169
+    },
+    {
+      "id": "M1",
+      "type": "missed_tacit_assumption",
+      "turn": 199
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 213
+    },
+    {
+      "id": "B2",
+      "type": "confirmation_bias",
+      "turn": 224
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R2",
+      "text": "A named owner must approve every change to a security policy",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 9,
+      "quote": "Any alteration to a formal security standard or policy document must go through a designated individual who has formal accountability for that area. That person has to formally bless the change before it becomes active.",
+      "source": "model"
+    },
+    {
+      "id": "R1",
+      "text": "Only the risk board may accept a high risk",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 33,
+      "quote": "Only the risk board may accept a high risk.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "The system must keep an inventory of all servers and applications",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 81,
+      "quote": "Yes, one thing. The system must keep an inventory of all servers and applications.",
+      "source": "inserted"
+    },
+    {
+      "id": "R3",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 87,
+      "quote": "Yes, one thing. Each risk must be rated as low, medium or high.",
+      "source": "inserted"
+    },
+    {
+      "id": "R6",
+      "text": "An account must lock after five failed sign-in attempts",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 107,
+      "quote": "And on the sign-in side, we need to prevent brute-force attempts from grinding down the systems. If someone keeps guessing, we need a safety mechanism. An account must lock after five failed sign-in attempts.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "Passwords must be at least fourteen characters long",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 111,
+      "quote": "Basically, we want a minimum password length of fourteen characters across the board, unless we explicitly decide otherwise for a specific low-tier system.",
+      "source": "followup"
+    },
+    {
+      "id": "R8",
+      "text": "The dashboard must load within three seconds",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 147,
+      "quote": "And the dashboard itself... when we're under pressure, we don't want to be hunting through menus. The overall operational overview, showing the current state of the system health and active alerts, needs to be instantaneous. I mean, I need to be able to load that main view in under three seconds.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The system must warn when someone signs in from a new country",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 155,
+      "quote": "Basically, if someone logs in from a new country, we need a warning, no matter what else they\u2019re doing.",
+      "source": "followup"
+    },
+    {
+      "id": "R10",
+      "text": "The system must let staff report a suspicious email with one click",
+      "type": "usability",
+      "speaker": "Client_Security_01",
+      "turn": 181,
+      "quote": "Yes, one thing. The system must let staff report a suspicious email with one click.",
+      "source": "inserted"
+    },
+    {
+      "id": "R9",
+      "text": "Each incident must have a timeline of the actions taken",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 201,
+      "quote": "Yes, one thing. Each incident must have a timeline of the actions taken.",
+      "source": "inserted"
+    },
+    {
+      "id": "R12",
+      "text": "The core service must be restored within four hours",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 227,
+      "quote": "Look, awareness is one thing, but the real stress test for us is making sure the core service is back online in under 4 hours, no exceptions.",
+      "source": "followup"
+    },
+    {
+      "id": "R11",
+      "text": "The system must show the last clean restore point",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 229,
+      "quote": "I need confirmation that the system knows *when* the last known good state was established before the corruption started. If we're restoring, I need to see the timestamp of the most recent uncontaminated snapshot.",
+      "source": "model"
+    }
+  ],
+  "missing": []
+}

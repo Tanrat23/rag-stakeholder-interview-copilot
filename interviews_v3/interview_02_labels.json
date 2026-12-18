@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "M2",
+      "type": "multiple_requirements",
+      "turn": 0
+    },
+    {
+      "id": "M1",
+      "type": "asked_for_solution",
+      "turn": 73
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 82
+    },
+    {
+      "id": "B1",
+      "type": "availability_bias",
+      "turn": 123
+    },
+    {
+      "id": "B2",
+      "type": "anchoring",
+      "turn": 129
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 196
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R2",
+      "text": "A named owner must approve every change to a security policy",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 7,
+      "quote": "Yeah, basically, every single policy change needs a specific person to sign off on it before it actually gets enforced.",
+      "source": "followup"
+    },
+    {
+      "id": "R1",
+      "text": "Security exceptions must expire after ninety days",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 15,
+      "quote": "We need the system to automatically shut down access if a vendor's compliance slips, and any waivers or exceptions have to be temporary\u2014like, no more than 90 days.",
+      "source": "followup"
+    },
+    {
+      "id": "R4",
+      "text": "Personal data must be tagged wherever it is stored",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 48,
+      "quote": "Well, the big thing is any spot holding personal information; it absolutely needs a tag on it no matter where it lives.",
+      "source": "followup"
+    },
+    {
+      "id": "R3",
+      "text": "The system must flag any device that is not in the inventory",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 68,
+      "quote": "Basically, if a device isn't showing up on the list, we need it flagged, no exceptions.",
+      "source": "followup"
+    },
+    {
+      "id": "R6",
+      "text": "Users must sign in with multi-factor authentication",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 94,
+      "quote": "Oh, the login process... honestly, that's non-negotiable for us these days. We cannot have anything relying on just a password, especially for systems touching regulated customer information. We absolutely require that every user must sign in with multi-factor authentication.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "Stored customer data must be encrypted",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 96,
+      "quote": "Protecting the data itself, yes. We have very stringent requirements around data at rest. Any customer data that passes through this system, or that we are tracking, absolutely must be encrypted while it's sitting in storage.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The system must warn when someone signs in from a new country",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 125,
+      "quote": "Basically, if someone logs in from a new country, we need a loud alert right away.",
+      "source": "followup"
+    },
+    {
+      "id": "R8",
+      "text": "Logs must be kept for twelve months",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 133,
+      "quote": "Precisely. It can't just log it; it needs to generate a noticeable warning for the SOC team. Now, speaking about retaining the records of these events, the compliance needs are strict on our side. All the operational records, all the access attempts, all the policy changes\u2014they must be kept accessible for a full twelve months.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "The system must notify the security lead by text message for critical incidents",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 192,
+      "quote": "Yes, it measures how smoothly our human response is flowing. And, to reiterate on the critical level communication, if we are in a situation where the threat is actively spreading or evolving, that direct notification to the security lead via text must happen the moment the system recognizes the threshold being crossed.",
+      "source": "model"
+    },
+    {
+      "id": "R9",
+      "text": "Each incident must have a timeline of the actions taken",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 200,
+      "quote": "Yes, one thing. Each incident must have a timeline of the actions taken.",
+      "source": "inserted"
+    },
+    {
+      "id": "R12",
+      "text": "The core service must be restored within four hours",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 212,
+      "quote": "Well, if something really serious hits\u2014something that impacts core business operations\u2014we absolutely need the primary functionality back up within four hours. If we go over that, the business impact is severe.",
+      "source": "model"
+    },
+    {
+      "id": "R11",
+      "text": "A report must be produced after every serious incident",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 238,
+      "quote": "Well, for any major blip, we need a rundown. Like, after every serious incident, we have to have a report generated.",
+      "source": "followup"
+    }
+  ],
+  "missing": []
+}

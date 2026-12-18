@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "B2",
+      "type": "framing_effect",
+      "turn": 35
+    },
+    {
+      "id": "M2",
+      "type": "missed_tacit_assumption",
+      "turn": 106
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 111
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 185
+    },
+    {
+      "id": "M1",
+      "type": "missed_clarification",
+      "turn": 269
+    },
+    {
+      "id": "B1",
+      "type": "anchoring",
+      "turn": 273
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "A named owner must approve every change to a security policy",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 7,
+      "quote": "That's critical. Any modification to a standing security policy must be formally approved by a designated senior manager within our compliance department.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "Only the risk board may accept a high risk",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 11,
+      "quote": "That responsibility rests solely with the executive risk steering committee. Nothing that's classified as high risk can be greenlit by anyone below that board.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "Personal data must be tagged wherever it is stored",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 89,
+      "quote": "Ideally, yes. We need a mechanism to ensure that whenever data is handled, its sensitivity is known. For instance, any data that qualifies as personal information needs to be distinctly marked within the system architecture.",
+      "source": "model"
+    },
+    {
+      "id": "R3",
+      "text": "The system must flag any device that is not in the inventory",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 109,
+      "quote": "Basically, if a device isn't on the list, it has to raise an alert immediately.",
+      "source": "followup"
+    },
+    {
+      "id": "R5",
+      "text": "Users must sign in with multi-factor authentication",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 149,
+      "quote": "Fundamentally, every single authenticated entry point must require more than just a password. We need to enforce that all users must sign in with multi-factor authentication.",
+      "source": "model"
+    },
+    {
+      "id": "R6",
+      "text": "An account must lock after five failed sign-in attempts",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 152,
+      "quote": "And we need more than just time-out functionality for inactivity. If the system detects a pattern of incorrect credentials\u2014repeated failures\u2014that should trigger an immediate protective measure. An account must lock after five failed sign-in attempts.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The system must send an alert within five minutes of suspicious activity",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 194,
+      "quote": "Basically, if we see something suspicious, we need an alert out within five minutes.",
+      "source": "followup"
+    },
+    {
+      "id": "R8",
+      "text": "The system must warn when someone signs in from a new country",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 243,
+      "quote": "Yeah, we gotta make sure the system flags anyone trying to log in from a different country.",
+      "source": "followup"
+    },
+    {
+      "id": "R10",
+      "text": "The system must let staff report a suspicious email with one click",
+      "type": "usability",
+      "speaker": "Client_Security_01",
+      "turn": 287,
+      "quote": "Yeah, and it needs to be super easy for people to flag something; like, they should be able to report a suspicious email in just one click.",
+      "source": "followup"
+    },
+    {
+      "id": "R9",
+      "text": "The system must notify the security lead by text message for critical incidents",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 297,
+      "quote": "Yeah, so if something big happens, we absolutely need the security lead to get a text alert right away for critical stuff.",
+      "source": "followup"
+    },
+    {
+      "id": "R12",
+      "text": "The core service must be restored within four hours",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 314,
+      "quote": "Basically, the main services have to be fully up and running within a four-hour window.",
+      "source": "followup"
+    },
+    {
+      "id": "R11",
+      "text": "The system must show the last clean restore point",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 317,
+      "quote": "Right. Like, if we're rolling back a system due to malicious changes, we absolutely must see the timestamp and the specific point in time that represents the last good state before the attack hit.",
+      "source": "model"
+    }
+  ],
+  "missing": []
+}

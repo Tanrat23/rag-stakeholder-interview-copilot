@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "M1",
+      "type": "asked_for_solution",
+      "turn": 48
+    },
+    {
+      "id": "B1",
+      "type": "optimism_bias",
+      "turn": 68
+    },
+    {
+      "id": "M2",
+      "type": "missed_alternative",
+      "turn": 208
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 210
+    },
+    {
+      "id": "B2",
+      "type": "confirmation_bias",
+      "turn": 240
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 252
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "The system must show which policies each team has accepted",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 11,
+      "quote": "It must be explicit. The system must show which policies each team has accepted. If they haven't accepted it, it needs to flag it clearly as a gap.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "Each supplier must be reviewed for security once a year",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 21,
+      "quote": "Yes. Every single supplier we depend on for critical services must undergo a full security review once a year.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "Personal data must be tagged wherever it is stored",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 84,
+      "quote": "Yeah, basically, any spot where personal data lives, it needs that tag attached to it, no matter where it is.",
+      "source": "followup"
+    },
+    {
+      "id": "R3",
+      "text": "The system must keep an inventory of all servers and applications",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 94,
+      "quote": "Yes, one thing. The system must keep an inventory of all servers and applications.",
+      "source": "inserted"
+    },
+    {
+      "id": "R5",
+      "text": "Stored customer data must be encrypted",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 120,
+      "quote": "For any customer data that resides in the system, it absolutely must be scrambled while it's not being actively processed. We require that all stored customer data must be encrypted.",
+      "source": "model"
+    },
+    {
+      "id": "R6",
+      "text": "Passwords must be at least fourteen characters long",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 128,
+      "quote": "The strength needs to be significant. We've seen dictionary attacks succeed against much weaker strings, so we need a hard floor. Passwords must be at least fourteen characters long.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "Every change to the security configuration must be logged",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 160,
+      "quote": "Absolutely. Every alteration made to how the security apparatus itself functions\u2014any modification to a control setting, a rule, or a policy threshold\u2014that needs to be captured in a dedicated, tamper-evident log.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The system must warn when someone signs in from a new country",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 162,
+      "quote": "Definitely keep those config changes separate, and we need a flag that triggers a warning if any login attempt comes from a country the user hasn't logged into within the last 30 days.",
+      "source": "followup"
+    },
+    {
+      "id": "R10",
+      "text": "The system must notify the security lead by text message for critical incidents",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 222,
+      "quote": "Text messages. Yes. For anything that crosses that critical threshold\u2014the one that implies active, unfolding damage\u2014the security director absolutely needs to receive a text message notification.",
+      "source": "model"
+    },
+    {
+      "id": "R9",
+      "text": "The system must let staff report a suspicious email with one click",
+      "type": "usability",
+      "speaker": "Client_Security_01",
+      "turn": 226,
+      "quote": "Yes. It needs to be incredibly simple. Staff should be able to select an email that looks suspicious and report it with just one click.",
+      "source": "model"
+    },
+    {
+      "id": "R12",
+      "text": "The core service must be restored within four hours",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 279,
+      "quote": "For the really essential, mission-critical stuff, we have to be strict. The core service has to be back online, fully operational, within four hours.",
+      "source": "model"
+    },
+    {
+      "id": "R11",
+      "text": "Users must be told when a service is running again",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 325,
+      "quote": "Well, basically, if a service comes back online, we need to make sure users know it's up within 5 minutes.",
+      "source": "followup"
+    }
+  ],
+  "missing": []
+}

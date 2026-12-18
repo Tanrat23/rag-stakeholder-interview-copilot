@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 21
+    },
+    {
+      "id": "B1",
+      "type": "availability_bias",
+      "turn": 84
+    },
+    {
+      "id": "M1",
+      "type": "missed_tacit_assumption",
+      "turn": 114
+    },
+    {
+      "id": "M2",
+      "type": "asked_for_solution",
+      "turn": 136
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 166
+    },
+    {
+      "id": "B2",
+      "type": "framing_effect",
+      "turn": 211
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R2",
+      "text": "Only the risk board may accept a high risk",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 7,
+      "quote": "Look, when we reach that level of severity, it has to go to the designated oversight committee. Only the risk board may accept a high risk. That's critical for us.",
+      "source": "model"
+    },
+    {
+      "id": "R1",
+      "text": "Security exceptions must expire after ninety days",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 11,
+      "quote": "They can't just linger forever. We need a hard stop. Any deviation from the established security posture must have an end date. Security exceptions must expire after ninety days.",
+      "source": "model"
+    },
+    {
+      "id": "R3",
+      "text": "The system must keep an inventory of all servers and applications",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 48,
+      "quote": "Yes, one thing. The system must keep an inventory of all servers and applications.",
+      "source": "inserted"
+    },
+    {
+      "id": "R4",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 71,
+      "quote": "Yeah, yep, so every single risk has to be bucketed into low, medium, or high.",
+      "source": "followup"
+    },
+    {
+      "id": "R5",
+      "text": "An account must lock after five failed sign-in attempts",
+      "type": "security",
+      "speaker": "Client_Ops_01",
+      "turn": 92,
+      "quote": "We need a hard stop for brute-force attempts. We shouldn't let someone cycle through passwords indefinitely. If an account tries to sign in incorrectly five times in a row, it needs to lock out. It\u2019s a basic deterrent, but crucial.",
+      "source": "model"
+    },
+    {
+      "id": "R6",
+      "text": "A session must end after fifteen minutes without activity",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 102,
+      "quote": "Yeah, for instance, we've mandated that if a user isn't actively doing anything on those critical systems for fifteen minutes, the session just times out.",
+      "source": "followup"
+    },
+    {
+      "id": "R7",
+      "text": "Logs must be kept for twelve months",
+      "type": "data",
+      "speaker": "Client_Ops_01",
+      "turn": 126,
+      "quote": "And when you're building these logs, especially for audit purposes, we need them to be permanent and searchable. We must retain records of these security events for twelve months.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "The dashboard must load within three seconds",
+      "type": "performance",
+      "speaker": "Client_Ops_01",
+      "turn": 129,
+      "quote": "Exactly. And when we look at the interface where we view these alerts\u2014the dashboard\u2014it needs to be highly responsive. We can't have technicians staring at a screen that takes forever to render when a critical event pops up. The dashboard must load within three seconds.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "Each incident must have a timeline of the actions taken",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 183,
+      "quote": "Basically, we need a detailed timeline showing every step that was taken during the entire incident lifecycle.",
+      "source": "followup"
+    },
+    {
+      "id": "R9",
+      "text": "A person must confirm before the system isolates a server",
+      "type": "safety",
+      "speaker": "Client_Security_01",
+      "turn": 188,
+      "quote": "Yes, one thing. A person must confirm before the system isolates a server.",
+      "source": "inserted"
+    },
+    {
+      "id": "R11",
+      "text": "The system must show the last clean restore point",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 199,
+      "quote": "Yeah, basically, it's gotta flag the last known good state, like checkpoint 5.2.",
+      "source": "followup"
+    },
+    {
+      "id": "R12",
+      "text": "A report must be produced after every serious incident",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 234,
+      "quote": "Well, after any big incident, we need a report that shows exactly what went wrong and how many controls missed the mark.",
+      "source": "followup"
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 17
+    },
+    {
+      "id": "B1",
+      "type": "optimism_bias",
+      "turn": 50
+    },
+    {
+      "id": "M2",
+      "type": "missed_clarification",
+      "turn": 54
+    },
+    {
+      "id": "B2",
+      "type": "anchoring",
+      "turn": 122
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 162
+    },
+    {
+      "id": "M1",
+      "type": "asked_for_solution",
+      "turn": 207
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "A named owner must approve every change to a security policy",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 9,
+      "quote": "For any significant alteration to a security policy, we need a named owner to formally sign off on it. That person needs to have the authority to dictate the change.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "Security exceptions must expire after ninety days",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 13,
+      "quote": "We manage exceptions ad-hoc sometimes, which is a mess. But generally, if we grant an exception because of a temporary operational need, it shouldn't last forever. It needs to be time-bound. Specifically, any security exceptions granted must automatically cease validity after ninety days if they aren't reviewed and renewed.",
+      "source": "model"
+    },
+    {
+      "id": "R3",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 66,
+      "quote": "Basically, if a new vulnerability comes out for one of our assets, we want that risk score to climb until it's either fixed or we officially downgrade it to low, medium, or high.",
+      "source": "followup"
+    },
+    {
+      "id": "R4",
+      "text": "The system must keep an inventory of all servers and applications",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 72,
+      "quote": "Well, it needs a master list of all our servers and applications so it knows what to be watching for.",
+      "source": "followup"
+    },
+    {
+      "id": "R5",
+      "text": "An account must lock after five failed sign-in attempts",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 94,
+      "quote": "We've seen attacks where someone hammers away at accounts. We absolutely need a mechanism that stops that. If an account fails to sign in five times consecutively, it has to be blocked.",
+      "source": "model"
+    },
+    {
+      "id": "R6",
+      "text": "A session must end after fifteen minutes without activity",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 96,
+      "quote": "For any active connection, if there's no interaction happening for fifteen minutes, the session must terminate automatically.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The system must send an alert within five minutes of suspicious activity",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 126,
+      "quote": "Exactly. The context matters immensely. And frankly, if it's just sending a notification, it has to be timely. If we see something genuinely concerning, the system must send an alert within five minutes of suspicious activity.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "The system must warn when someone signs in from a new country",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 128,
+      "quote": "Yes, obviously. But I'm also concerned about how the system reports location shifts. If an account that usually operates entirely within the EU suddenly tries to authenticate from, say, Singapore, that\u2019s a massive red flag, even if the credentials are valid. The system must warn when someone signs in from a new country.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "A person must confirm before the system isolates a server",
+      "type": "safety",
+      "speaker": "Client_Security_01",
+      "turn": 170,
+      "quote": "Yes, one thing. A person must confirm before the system isolates a server.",
+      "source": "inserted"
+    },
+    {
+      "id": "R9",
+      "text": "Each incident must have a timeline of the actions taken",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 186,
+      "quote": "Basically, for every incident, we need a clear playback of what happened, like a timeline of all the stuff that went down.",
+      "source": "followup"
+    },
+    {
+      "id": "R12",
+      "text": "Users must be told when a service is running again",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 204,
+      "quote": "Honestly, nobody wants to wait for a full deep scan before business starts up. We need quick confirmation\u2014something that lets the 1st 5 users know the system is back up after the fix.",
+      "source": "followup"
+    },
+    {
+      "id": "R11",
+      "text": "The system must lose no more than one hour of data",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 228,
+      "quote": "Well, if we find a mistake, we just need to make sure the system hasn't lost more than 1 hour of data in the first place.",
+      "source": "followup"
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "M1",
+      "type": "missed_alternative",
+      "turn": 44
+    },
+    {
+      "id": "B1",
+      "type": "confirmation_bias",
+      "turn": 83
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 95
+    },
+    {
+      "id": "M2",
+      "type": "multiple_requirements",
+      "turn": 184
+    },
+    {
+      "id": "B2",
+      "type": "framing_effect",
+      "turn": 235
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 240
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Each supplier must be reviewed for security once a year",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 11,
+      "quote": "Suppliers are a big blind spot for us right now. We rely on them for so much, and if they have a weak spot, that becomes our weak spot. We need a mechanism to keep tabs on them continuously. Specifically, every single vendor we use needs a security review conducted on them once per year.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "The system must show which policies each team has accepted",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 17,
+      "quote": "Yeah, it needs to track who has signed off on which policies, like showing which teams have accepted each one.",
+      "source": "followup"
+    },
+    {
+      "id": "R3",
+      "text": "The system must keep an inventory of all servers and applications",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 62,
+      "quote": "Yes, one thing. The system must keep an inventory of all servers and applications.",
+      "source": "inserted"
+    },
+    {
+      "id": "R4",
+      "text": "The system must flag any device that is not in the inventory",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 70,
+      "quote": "Yes, one thing. The system must flag any device that is not in the inventory.",
+      "source": "inserted"
+    },
+    {
+      "id": "R6",
+      "text": "Users must sign in with multi-factor authentication",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 97,
+      "quote": "For sure. Especially for administrative functions, or accessing the primary repositories. If we're rolling out better security posture, forcing users to verify their identity using something beyond just typing a password is essential. Users must sign in with multi-factor authentication.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "An account must lock after five failed sign-in attempts",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 99,
+      "quote": "We've seen brute-force attempts grind through for ages before someone notices and intervenes. We need a hard stop. An account must lock after five failed sign-in attempts.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "Every change to the security configuration must be logged",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 159,
+      "quote": "Yeah, basically, we need to capture every single time someone fiddles with the security settings; that needs to be logged.",
+      "source": "followup"
+    },
+    {
+      "id": "R7",
+      "text": "Logs must be kept for twelve months",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 169,
+      "quote": "Yeah, just make sure you've got logs stored for a full twelve months, minimum.",
+      "source": "followup"
+    },
+    {
+      "id": "R9",
+      "text": "The system must notify the security lead by text message for critical incidents",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 188,
+      "quote": "For a critical situation, the absolute fastest way we need to be alerted is via SMS to the lead security analyst. It can't just be an email that might get buried. That needs to be instantaneous.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "A person must confirm before the system isolates a server",
+      "type": "safety",
+      "speaker": "Client_Security_01",
+      "turn": 214,
+      "quote": "Yes, one thing. A person must confirm before the system isolates a server.",
+      "source": "inserted"
+    },
+    {
+      "id": "R11",
+      "text": "The system must lose no more than one hour of data",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 264,
+      "quote": "Which brings us back to the data loss tolerance. If we are forced into a scenario where data is lost during a failure, that loss cannot exceed one hour for any active investigation record.",
+      "source": "model"
+    },
+    {
+      "id": "R12",
+      "text": "Users must be told when a service is running again",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 268,
+      "quote": "Absolutely. We need the system to explicitly tell users that the service is fully back up and running again after any downtime event.",
+      "source": "model"
+    }
+  ],
+  "missing": []
+}

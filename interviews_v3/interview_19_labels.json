@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 28
+    },
+    {
+      "id": "B1",
+      "type": "availability_bias",
+      "turn": 71
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 78
+    },
+    {
+      "id": "M2",
+      "type": "missed_alternative",
+      "turn": 119
+    },
+    {
+      "id": "B2",
+      "type": "confirmation_bias",
+      "turn": 136
+    },
+    {
+      "id": "M1",
+      "type": "asked_for_solution",
+      "turn": 142
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Security exceptions must expire after ninety days",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 12,
+      "quote": "They absolutely cannot. If we grant an exception, there must be a defined review point. Security exceptions must expire after ninety days.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "The system must show which policies each team has accepted",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 23,
+      "quote": "Yes, one thing. The system must show which policies each team has accepted.",
+      "source": "inserted"
+    },
+    {
+      "id": "R3",
+      "text": "Every asset must have a named owner",
+      "type": "data",
+      "speaker": "Client_Ops_01",
+      "turn": 65,
+      "quote": "And when we look at the assets themselves, we need more than just an IP address or a hostname. We need to know who is ultimately responsible for that piece of infrastructure or application if something goes wrong. If I have to point to one person who owns the compliance outcome for that server, the system needs to capture that. Every asset must have a named owner.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Ops_01",
+      "turn": 74,
+      "quote": "And when we assess any specific vulnerability or potential threat against an identified asset, it has to land somewhere on a defined spectrum. We need to assign a severity level to that identified exposure. Each risk must be rated as low, medium or high.",
+      "source": "model"
+    },
+    {
+      "id": "R6",
+      "text": "A session must end after fifteen minutes without activity",
+      "type": "security",
+      "speaker": "Client_Ops_01",
+      "turn": 106,
+      "quote": "And this verification shouldn't just be a one-time login check. If someone walks away from their terminal, or if the security posture of their endpoint changes mid-session, the system needs to react immediately. We need a strict inactivity timeout, specifically, so that if there\u2019s no sign of human engagement within fifteen minutes, the connection terminates automatically.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "Users must sign in with multi-factor authentication",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 108,
+      "quote": "We absolutely require that every single user engaging with the protected assets undergoes a rigorous secondary verification step at the point of entry. They must sign in with multi-factor authentication.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The dashboard must load within three seconds",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 127,
+      "quote": "Precisely. And when we talk about the visualization of these events\u2014the monitoring interface\u2014we need it to be fast. The dashboard must load within three seconds. If the triage team has to wait, the incident response time increases unnecessarily.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "Every change to the security configuration must be logged",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 149,
+      "quote": "Yeah, and just to be clear, every single tweak we make to the security settings has to get logged down.",
+      "source": "followup"
+    },
+    {
+      "id": "R9",
+      "text": "Each incident must have a timeline of the actions taken",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 176,
+      "quote": "On that single pane of glass, for every single step we take\u2014whether it\u2019s a firewall block or a service restart\u2014the system must maintain a chronological record of that action. We absolutely must have a complete record of the sequence of events and the countermeasures applied, down to the second. Each incident must have a timeline of the actions taken.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "The system must let staff report a suspicious email with one click",
+      "type": "usability",
+      "speaker": "Client_Security_01",
+      "turn": 181,
+      "quote": "Yes. We need a mechanism where they can flag a suspicious message with a single click, and that report gets funneled immediately into the relevant triage queue for our team. The system must let staff report a suspicious email with one click.",
+      "source": "model"
+    },
+    {
+      "id": "R12",
+      "text": "Users must be told when a service is running again",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 233,
+      "quote": "Yeah, basically, if a service is up and running again, the users gotta see that notification within 5 minutes.",
+      "source": "followup"
+    },
+    {
+      "id": "R11",
+      "text": "The system must show the last clean restore point",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 244,
+      "quote": "Basically, we need proof that it\u2019s rolling back to a known good state, like the last clean restore point, whatever that is.",
+      "source": "followup"
+    }
+  ],
+  "missing": []
+}

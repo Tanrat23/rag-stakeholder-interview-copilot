@@ -1,0 +1,187 @@
+{
+  "model": "qwen3:8b",
+  "found": [
+    {
+      "quote": "The board, they're the ones who ultimately sign off on the level of exposure we are willing to tolerate.",
+      "kind": "requirement",
+      "text": "The board has the final authority to approve the level of exposure the organization is willing to accept.",
+      "type": "functional",
+      "turn": 3,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "Our appetite is quite conservative, generally speaking. We prefer to mitigate things proactively.",
+      "kind": "requirement",
+      "text": "The organization prefers to mitigate security risks proactively rather than reactively.",
+      "type": "security",
+      "turn": 5,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "If something comes up that's categorized as a serious danger, only the board members themselves are authorized to give the green light to proceed with that level of risk.",
+      "kind": "requirement",
+      "text": "Only board members are authorized to approve proceeding with risks categorized as serious dangers.",
+      "type": "security",
+      "turn": 5,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "Every single one of our external vendors needs a security evaluation conducted, and that review has to happen at least every 12 months.",
+      "kind": "requirement",
+      "text": "Every external vendor must undergo a security evaluation at least every 12 months.",
+      "type": "functional",
+      "turn": 7,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "They are quite layered. We have corporate-wide policies, and then departmental policies that specify how those corporate rules are applied in practice. The system needs to support the traceability of which policy applies to which function.",
+      "kind": "requirement",
+      "text": "The system must support the traceability of which policy applies to which function.",
+      "type": "functional",
+      "turn": 9,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "They need to be flexible, frankly.",
+      "kind": "requirement",
+      "text": "Policies must be flexible to adapt to changing threats and new attack vectors.",
+      "type": "functional",
+      "turn": 11,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "That assessment has to follow a formal sign-off chain.",
+      "kind": "requirement",
+      "text": "The risk assessment for new capabilities must follow a formal sign-off chain.",
+      "type": "functional",
+      "turn": 13,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "It can't just be an IT decision.",
+      "kind": "requirement",
+      "text": "The risk assessment for new capabilities cannot be decided solely by IT.",
+      "type": "functional",
+      "turn": 13,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "It needs to be vetted against our defined tolerance levels before we move forward with implementation.",
+      "kind": "requirement",
+      "text": "The risk assessment for new capabilities must be vetted against defined tolerance levels before implementation.",
+      "type": "functional",
+      "turn": 13,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "Well, basically, every vendor we work with has to go through a security check once a year.",
+      "kind": "requirement",
+      "text": "Every vendor we work with must undergo a security check once a year.",
+      "type": "functional",
+      "turn": 15,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "The technical teams provide the data on potential vulnerabilities, sure. But the determination of what that data translates to in terms of business risk\u2014that's where the senior governing body takes the lead.",
+      "kind": "requirement",
+      "text": "The senior governing body is responsible for determining what potential vulnerabilities translate to in terms of business risk.",
+      "type": "functional",
+      "turn": 17,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "We certainly follow best practices, of course. But what we really need is the capability to map our internal controls against a set of established industry benchmarks, so we can prove compliance in an audit setting.",
+      "kind": "requirement",
+      "text": "The client needs the capability to map internal controls against established industry benchmarks to prove compliance during audits.",
+      "type": "functional",
+      "turn": 19,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "Well, yeah, basically, only the board can sign off if the risk is flagged as high, you know?",
+      "kind": "requirement",
+      "text": "The board must be the only entity authorized to approve high-risk determinations.",
+      "type": "functional",
+      "turn": 21,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "It\u2019s a mix, really. There are specific datasets containing sensitive personal identifiers, and then there are less sensitive transactional histories, but the primary concern is making sure all that information is maintained in a reasonably secure manner.",
+      "kind": "requirement",
+      "text": "All customer information, whether sensitive or less sensitive, must be maintained in a reasonably secure manner.",
+      "type": "security",
+      "turn": 25,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "Each major piece of equipment or data set needs to have a designated person responsible for its security posture, you know, someone who answers when things go sideways with it.",
+      "kind": "requirement",
+      "text": "Each major piece of equipment or data set must have a designated person responsible for its security posture.",
+      "type": "security",
+      "turn": 27,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "It depends on the nature of the risk. For, say, a minor configuration oversight on a non-critical server, the team can probably self-assess it as low. But if we're talking about a potential breach of the core client database, then that has to be flagged immediately as high.",
+      "kind": "requirement",
+      "text": "The severity of a risk is determined based on its nature, with minor configuration issues on non-critical servers assessed as low and potential breaches of the core client database flagged immediately as high.",
+      "type": "security",
+      "turn": 31,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "The risk rating\u2014whether it lands in the low, medium, or high bucket\u2014is always tied back to what that means for the business operations and our commitments.",
+      "kind": "requirement",
+      "text": "The risk rating for vulnerabilities or threats must be determined based on their impact on business operations and commitments.",
+      "type": "functional",
+      "turn": 33,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "We need the system to be able to clearly link the asset, the recognized risk against it, and the designated person responsible for mitigating that risk, all in one place.",
+      "kind": "requirement",
+      "text": "The system must clearly link the asset, the recognized risk against it, and the designated person responsible for mitigating that risk, all in one place.",
+      "type": "functional",
+      "turn": 35,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "Yes, one thing. Every asset must have a named owner.",
+      "kind": "requirement",
+      "text": "Every asset must have a named owner.",
+      "type": "functional",
+      "turn": 37,
+      "speaker": "Client_Security_01"
+    },
+    {
+      "quote": "We need a clear, consolidated view of everything that matters to us from a security point of view.",
+      "kind": "requirement",
+      "text": "The system must provide a clear, consolidated view of all security-relevant information.",
+      "type": "functional",
+      "turn": 39,
+      "speaker": "Client_Security_01"
+    }
+  ],
+  "seconds": [
+    0.22044777870178223,
+    1.406062364578247,
+    2.2352771759033203,
+    1.310457706451416,
+    1.726630449295044,
+    1.0214407444000244,
+    2.6773171424865723,
+    1.1241285800933838,
+    1.6216161251068115,
+    1.578023910522461,
+    1.5469496250152588,
+    0.19833707809448242,
+    1.623274564743042,
+    2.5383310317993164,
+    2.358006477355957,
+    2.554697275161743,
+    1.3725028038024902,
+    2.907479763031006,
+    1.0772600173950195,
+    1.2593390941619873
+  ]
+}

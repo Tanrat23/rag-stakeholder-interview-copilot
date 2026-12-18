@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "M1",
+      "type": "multiple_requirements",
+      "turn": 0
+    },
+    {
+      "id": "M2",
+      "type": "missed_clarification",
+      "turn": 7
+    },
+    {
+      "id": "B1",
+      "type": "availability_bias",
+      "turn": 39
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 128
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 158
+    },
+    {
+      "id": "B2",
+      "type": "framing_effect",
+      "turn": 204
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R2",
+      "text": "Security exceptions must expire after ninety days",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 6,
+      "quote": "Basically, anything too strict is a no-go, but for things that need to bend the rules, those exceptions have to wrap up after 90 days.",
+      "source": "followup"
+    },
+    {
+      "id": "R1",
+      "text": "Each supplier must be reviewed for security once a year",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 10,
+      "quote": "Exactly. For any supplier that plays a role in supporting this security posture, we need a formal check. Specifically, each supplier must be reviewed for security once a year.",
+      "source": "model"
+    },
+    {
+      "id": "R3",
+      "text": "The system must flag any device that is not in the inventory",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 47,
+      "quote": "It absolutely needs to flag things that are running but aren't in our master list. If a device suddenly shows up on the network segment and it hasn't gone through our procurement and registration process, that's an immediate red flag for us.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 56,
+      "quote": "We just need every single risk scored as low, medium, or high.",
+      "source": "followup"
+    },
+    {
+      "id": "R6",
+      "text": "A session must end after fifteen minutes without activity",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 80,
+      "quote": "Beyond the basic requirement, we're concerned about session longevity. If someone walks away from their workstation\u2014even if they didn't actively log out\u2014the session shouldn't just hang around indefinitely. We need automatic termination after fifteen minutes without any input from the user.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "Stored customer data must be encrypted",
+      "type": "security",
+      "speaker": "Client_Ops_01",
+      "turn": 87,
+      "quote": "And related to that, when we look at the actual data, especially the customer information we handle\u2014the PII, the financial records\u2014we need assurance that it\u2019s protected at rest and in transit. The encryption standards used must be robust and verifiable by an auditor. Stored customer data must be encrypted.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "Every change to the security configuration must be logged",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 126,
+      "quote": "And when it comes to the actual logging of security events, beyond just what the detection system flags\u2014we need comprehensive capture. I'm thinking about configuration changes specifically. Any time someone tweaks a firewall rule, or modifies an access policy, or changes a logging parameter... that entire change needs to be recorded immutably.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The system must warn when someone signs in from a new country",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 150,
+      "quote": "We absolutely need it to flag anybody logging in from a country they've never touched before.",
+      "source": "followup"
+    },
+    {
+      "id": "R10",
+      "text": "The system must notify the security lead by text message for critical incidents",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 161,
+      "quote": "For anything major, the security lead needs to get a text alert right away, specifically for those critical stuff.",
+      "source": "followup"
+    },
+    {
+      "id": "R9",
+      "text": "The system must let staff report a suspicious email with one click",
+      "type": "usability",
+      "speaker": "Client_Security_01",
+      "turn": 187,
+      "quote": "Well, for reporting, it has to be super simple\u2014staff should be able to flag a sketchy email with just one click.",
+      "source": "followup"
+    },
+    {
+      "id": "R12",
+      "text": "Users must be told when a service is running again",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 192,
+      "quote": "Basically, we need a clear notification to the end-user, like, within 5 minutes, that the service is officially back online.",
+      "source": "followup"
+    },
+    {
+      "id": "R11",
+      "text": "The system must show the last clean restore point",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 195,
+      "quote": "Absolutely. Before we even think about bringing users back online, we need a clear indicator showing us the last known good state we can rely on. Like, \"Here is the last time we know for sure everything was untainted.\"",
+      "source": "model"
+    }
+  ],
+  "missing": []
+}

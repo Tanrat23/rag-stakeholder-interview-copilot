@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 37
+    },
+    {
+      "id": "M1",
+      "type": "missed_clarification",
+      "turn": 47
+    },
+    {
+      "id": "M2",
+      "type": "multiple_requirements",
+      "turn": 49
+    },
+    {
+      "id": "B1",
+      "type": "availability_bias",
+      "turn": 224
+    },
+    {
+      "id": "B2",
+      "type": "confirmation_bias",
+      "turn": 225
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 260
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Only the risk board may accept a high risk",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 3,
+      "quote": "Well, for any significant alteration to our established security postures or how we categorize threats, it really has to come from the executive level. Specifically, only the risk board may accept a high risk.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "A named owner must approve every change to a security policy",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 5,
+      "quote": "Absolutely. We have a policy in place where a specifically assigned individual has to give their official approval before any security policy is updated or changed. It can't just be someone junior tinkering with it. A named owner must approve every change to a security policy.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "Every asset must have a named owner",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 58,
+      "quote": "Honestly, we don't really have granular controls tied to the data itself. For everything we've got, we must assign one named owner for each asset.",
+      "source": "followup"
+    },
+    {
+      "id": "R3",
+      "text": "Personal data must be tagged wherever it is stored",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 92,
+      "quote": "Basically, anything that holds personal data needs to be tagged no matter where it ends up.",
+      "source": "followup"
+    },
+    {
+      "id": "R6",
+      "text": "Stored customer data must be encrypted",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 109,
+      "quote": "The specific data sets that contain identifiable customer information, for example, absolutely must be secured whether it\u2019s sitting in a database or being transferred across a network connection. It\u2019s non-negotiable. Stored customer data must be encrypted.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "Passwords must be at least fourteen characters long",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 117,
+      "quote": "There are. For any account that has access to sensitive information, the credentials themselves have to be very tough. We require that passwords must be at least fourteen characters long.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "Logs must be kept for twelve months",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 157,
+      "quote": "Yes, for compliance reasons, all the detailed activity logs must be retained for twelve months.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The dashboard must load within three seconds",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 185,
+      "quote": "Look, the whole thing has to feel snappy; we're talking three seconds maximum for that dashboard to pop up.",
+      "source": "followup"
+    },
+    {
+      "id": "R10",
+      "text": "Critical incidents must be acknowledged within fifteen minutes",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 202,
+      "quote": "It has to be acknowledged within fifteen minutes. That is a hard requirement for the most severe events, no excuses.",
+      "source": "model"
+    },
+    {
+      "id": "R9",
+      "text": "The system must let staff report a suspicious email with one click",
+      "type": "usability",
+      "speaker": "Client_Security_01",
+      "turn": 216,
+      "quote": "Yes, one thing. The system must let staff report a suspicious email with one click.",
+      "source": "inserted"
+    },
+    {
+      "id": "R11",
+      "text": "Users must be told when a service is running again",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 230,
+      "quote": "Yes, one thing. Users must be told when a service is running again.",
+      "source": "inserted"
+    },
+    {
+      "id": "R12",
+      "text": "A report must be produced after every serious incident",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 236,
+      "quote": "Yeah, basically, after any big incident, we need a full report detailing everything that went down and how it was fixed.",
+      "source": "followup"
+    }
+  ],
+  "missing": []
+}

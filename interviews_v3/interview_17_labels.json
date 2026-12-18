@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "B1",
+      "type": "availability_bias",
+      "turn": 27
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 42
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 66
+    },
+    {
+      "id": "B2",
+      "type": "optimism_bias",
+      "turn": 67
+    },
+    {
+      "id": "M2",
+      "type": "asked_for_solution",
+      "turn": 93
+    },
+    {
+      "id": "M1",
+      "type": "missed_tacit_assumption",
+      "turn": 94
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "The system must show which policies each team has accepted",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 7,
+      "quote": "Roles are defined in job descriptions, yes, but those descriptions don't always map cleanly to current security responsibilities. We have gaps, particularly when projects span multiple departments. We need a way to visualize who owns the compliance for a given process. The system must show which policies each team has accepted.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "Each supplier must be reviewed for security once a year",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 11,
+      "quote": "No, not formally. We might check in if there\u2019s a major incident, but we don't have a scheduled review cycle. We need a process where each supplier must be reviewed for security once a year.",
+      "source": "model"
+    },
+    {
+      "id": "R3",
+      "text": "Every asset must have a named owner",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 22,
+      "quote": "Exactly. We can't just point at \"IT.\" We need a clear individual assigned to every piece of critical infrastructure and every major dataset. Every asset must have a named owner.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "The system must keep an inventory of all servers and applications",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 25,
+      "quote": "Yes, one thing. The system must keep an inventory of all servers and applications.",
+      "source": "inserted"
+    },
+    {
+      "id": "R6",
+      "text": "Stored customer data must be encrypted",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 34,
+      "quote": "Honestly, if customer data is involved, it has to be scrambled up\u2014we need all that stored info to be encrypted.",
+      "source": "followup"
+    },
+    {
+      "id": "R5",
+      "text": "A session must end after fifteen minutes without activity",
+      "type": "security",
+      "speaker": "Client_Ops_01",
+      "turn": 44,
+      "quote": "Oh, those unattended sessions are a big risk point. We need the system to automatically log out any user if they haven\u2019t been active for fifteen minutes.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "Logs must be kept for twelve months",
+      "type": "data",
+      "speaker": "Client_Ops_01",
+      "turn": 58,
+      "quote": "Well, for our regulatory needs, we have to keep all the relevant operational logs for twelve months. That's a hard requirement for us,.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "Every change to the security configuration must be logged",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 59,
+      "quote": "And on that note, when it comes to the system's own settings\u2014the security policies, the rules you build in\u2014we absolutely must have a record of who changed what, and when they changed it. That's non-negotiable for accountability.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "A person must confirm before the system isolates a server",
+      "type": "safety",
+      "speaker": "Client_Security_01",
+      "turn": 77,
+      "quote": "Absolutely not. Never without verification. If the system flags a device, the analyst needs to bring that to a senior security engineer, and that engineer must verify the situation before any isolation action is taken. A person must confirm before the system isolates a server.",
+      "source": "model"
+    },
+    {
+      "id": "R9",
+      "text": "The system must let staff report a suspicious email with one click",
+      "type": "usability",
+      "speaker": "Client_Security_01",
+      "turn": 80,
+      "quote": "We need a very low barrier to entry for those reports. People are busy, they're stressed, and they might hesitate to interrupt a major workflow just to flag something minor that seems wrong, like a weird email. The system must let staff report a suspicious email with one click.",
+      "source": "model"
+    },
+    {
+      "id": "R11",
+      "text": "The core service must be restored within four hours",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 96,
+      "quote": "We have strict SLAs for our core functions. If a critical service goes down, the whole thing needs to be back online and operational within four hours.",
+      "source": "model"
+    },
+    {
+      "id": "R12",
+      "text": "The system must show the last clean restore point",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 98,
+      "quote": "Yes, that visibility into the last known good state is non-negotiable for regulatory purposes and just general sanity. We need the system to pinpoint the exact moment that clean checkpoint was verified.",
+      "source": "model"
+    }
+  ],
+  "missing": []
+}

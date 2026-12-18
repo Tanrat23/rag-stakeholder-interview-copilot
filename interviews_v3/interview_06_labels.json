@@ -1,0 +1,142 @@
+{
+  "labels": [
+    {
+      "id": "M1",
+      "type": "missed_tacit_assumption",
+      "turn": 38
+    },
+    {
+      "id": "B2",
+      "type": "anchoring",
+      "turn": 63
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 117
+    },
+    {
+      "id": "B1",
+      "type": "framing_effect",
+      "turn": 143
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 164
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Security exceptions must expire after ninety days",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 7,
+      "quote": "Basically, any time someone asks for an exception, it has to be set to automatically expire after 90 days.",
+      "source": "followup"
+    },
+    {
+      "id": "R2",
+      "text": "Each supplier must be reviewed for security once a year",
+      "type": "functional",
+      "speaker": "Client_Ops_01",
+      "turn": 21,
+      "quote": "Specifically, we require that every single supplier who touches our data must undergo a formal security assessment at least one time annually.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "The system must keep an inventory of all servers and applications",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 55,
+      "quote": "Basically, we need a central list of every server and app so we can actually track that stuff.",
+      "source": "followup"
+    },
+    {
+      "id": "R3",
+      "text": "The system must flag any device that is not in the inventory",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 78,
+      "quote": "Yes, one thing. The system must flag any device that is not in the inventory.",
+      "source": "inserted"
+    },
+    {
+      "id": "R6",
+      "text": "An account must lock after five failed sign-in attempts",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 105,
+      "quote": "Yeah, we should totally lock 'em out after 5 tries to sign in, just to be safe.",
+      "source": "followup"
+    },
+    {
+      "id": "R5",
+      "text": "Stored customer data must be encrypted",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 123,
+      "quote": "Yes, one thing. Stored customer data must be encrypted.",
+      "source": "inserted"
+    },
+    {
+      "id": "R7",
+      "text": "The system must send an alert within five minutes of suspicious activity",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 134,
+      "quote": "Yes, absolutely. If we see something that looks genuinely suspicious, we need to be notified within five minutes. No exceptions there.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "Every change to the security configuration must be logged",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 138,
+      "quote": "Yes, every single modification to the security ruleset or configuration needs to be recorded.",
+      "source": "model"
+    },
+    {
+      "id": "R9",
+      "text": "Critical incidents must be acknowledged within fifteen minutes",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 173,
+      "quote": "Precisely. And for anything that hits that highest tier\u2014the really nasty stuff\u2014there's a strict Service Level Objective we have. The designated responder absolutely must acknowledge receipt of that notification within fifteen minutes.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "A person must confirm before the system isolates a server",
+      "type": "safety",
+      "speaker": "Client_Security_01",
+      "turn": 178,
+      "quote": "Exactly. And frankly, we don't want the system to just do it unilaterally. We need a mandatory gate. Before it cuts off network access or freezes processes on a machine, someone with appropriate authority has to give a distinct go-ahead. A second human confirmation is required before any active containment measure is deployed.",
+      "source": "model"
+    },
+    {
+      "id": "R12",
+      "text": "The system must lose no more than one hour of data",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 227,
+      "quote": "Yes, one thing. The system must lose no more than one hour of data.",
+      "source": "inserted"
+    },
+    {
+      "id": "R11",
+      "text": "The system must show the last clean restore point",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 253,
+      "quote": "Yeah, basically, we need it to show us the last good rollback point without any major lag.",
+      "source": "followup"
+    }
+  ],
+  "missing": [
+    "M2"
+  ]
+}

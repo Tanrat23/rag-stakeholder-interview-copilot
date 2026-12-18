@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "M2",
+      "type": "missed_clarification",
+      "turn": 26
+    },
+    {
+      "id": "B2",
+      "type": "optimism_bias",
+      "turn": 49
+    },
+    {
+      "id": "B1",
+      "type": "availability_bias",
+      "turn": 57
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 71
+    },
+    {
+      "id": "M1",
+      "type": "asked_for_solution",
+      "turn": 80
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 98
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R2",
+      "text": "Each supplier must be reviewed for security once a year",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 15,
+      "quote": "Well, basically, every vendor we work with has to go through a security check once a year.",
+      "source": "followup"
+    },
+    {
+      "id": "R1",
+      "text": "Only the risk board may accept a high risk",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 21,
+      "quote": "Well, yeah, basically, only the board can sign off if the risk is flagged as high, you know?",
+      "source": "followup"
+    },
+    {
+      "id": "R3",
+      "text": "Each risk must be rated as low, medium or high",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 31,
+      "quote": "It depends on the nature of the risk. For, say, a minor configuration oversight on a non-critical server, the team can probably self-assess it as low. But if we're talking about a potential breach of the core client database, then that has to be flagged immediately as high.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "Every asset must have a named owner",
+      "type": "data",
+      "speaker": "Client_Security_01",
+      "turn": 37,
+      "quote": "Yes, one thing. Every asset must have a named owner.",
+      "source": "inserted"
+    },
+    {
+      "id": "R6",
+      "text": "A session must end after fifteen minutes without activity",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 45,
+      "quote": "That's also important. If someone walks away from their desk, or just gets distracted, we don't want that session lingering forever. We need the system to automatically log them out if they haven't interacted with it within fifteen minutes.",
+      "source": "model"
+    },
+    {
+      "id": "R5",
+      "text": "Users must sign in with multi-factor authentication",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 51,
+      "quote": "Yeah, so when they deem it low risk, they have to log that and get it signed off, and we need MFA for sign-in.",
+      "source": "followup"
+    },
+    {
+      "id": "R8",
+      "text": "Every change to the security configuration must be logged",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 61,
+      "quote": "It\u2019s both, but the changes are huge. For example, if someone goes in and modifies a core firewall rule, or changes a policy setting that affects data flow, we need a complete record of who did it, when, and what the previous setting was. Every change to the security configuration must be logged.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The dashboard must load within three seconds",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 63,
+      "quote": "It has to be fast. If the dashboard takes too long to render, we lose momentum when we\u2019re responding to an incident. It really needs to load within three seconds.",
+      "source": "model"
+    },
+    {
+      "id": "R9",
+      "text": "A person must confirm before the system isolates a server",
+      "type": "safety",
+      "speaker": "Client_Security_01",
+      "turn": 81,
+      "quote": "For network segmentation or isolating a workstation, there absolutely has to be a double-check. No machine gets locked down by the tool without someone explicitly saying okay on their end. We require confirmation before the system locks down any server.",
+      "source": "model"
+    },
+    {
+      "id": "R10",
+      "text": "The system must notify the security lead by text message for critical incidents",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 83,
+      "quote": "For the absolute worst-case scenarios, the security lead must be notified instantly via text message. We need that immediate, undeniable alert for those critical incidents.",
+      "source": "model"
+    },
+    {
+      "id": "R11",
+      "text": "The core service must be restored within four hours",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 96,
+      "quote": "Well, it has to be a full write-up, detailing the whole thing\u2014what broke, how the team dealt with it, and what fixes we need to put in place, so that we know exactly what happened, even if we got back online in under four hours.",
+      "source": "followup"
+    },
+    {
+      "id": "R12",
+      "text": "A report must be produced after every serious incident",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 104,
+      "quote": "Yes, one thing. A report must be produced after every serious incident.",
+      "source": "inserted"
+    }
+  ],
+  "missing": []
+}

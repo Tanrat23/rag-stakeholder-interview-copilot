@@ -1,0 +1,145 @@
+{
+  "labels": [
+    {
+      "id": "B2",
+      "type": "framing_effect",
+      "turn": 10
+    },
+    {
+      "id": "C1a",
+      "type": "contradiction_first",
+      "turn": 30
+    },
+    {
+      "id": "M1",
+      "type": "missed_tacit_assumption",
+      "turn": 34
+    },
+    {
+      "id": "C1b",
+      "type": "contradiction_second",
+      "turn": 44
+    },
+    {
+      "id": "M2",
+      "type": "missed_alternative",
+      "turn": 93
+    },
+    {
+      "id": "B1",
+      "type": "confirmation_bias",
+      "turn": 100
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Each supplier must be reviewed for security once a year",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 7,
+      "quote": "Honestly, it's mostly a snapshot review when we onboard them. But we\u2019ve noticed that risk profile changes over time, so we need a more structured approach to ongoing assurance. Each supplier must be reviewed for security once a year.",
+      "source": "model"
+    },
+    {
+      "id": "R2",
+      "text": "Security exceptions must expire after ninety days",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 9,
+      "quote": "That\u2019s a real worry. Sometimes a technical necessity means we have to temporarily bypass a standard control. We can't let those exceptions become permanent fixtures, so we absolutely need a mechanism to force a review and removal. Security exceptions must expire after ninety days.",
+      "source": "model"
+    },
+    {
+      "id": "R3",
+      "text": "The system must keep an inventory of all servers and applications",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 20,
+      "quote": "Well, it needs to be comprehensive. We need the system to maintain a complete listing of every server and every application running, without fail. That way, if something is running, we know about it.",
+      "source": "model"
+    },
+    {
+      "id": "R4",
+      "text": "The system must flag any device that is not in the inventory",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 22,
+      "quote": "Yes, one thing. The system must flag any device that is not in the inventory.",
+      "source": "inserted"
+    },
+    {
+      "id": "R5",
+      "text": "Passwords must be at least fourteen characters long",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 48,
+      "quote": "Yeah, basically, any password for anything critical has to hit a minimum of fourteen characters.",
+      "source": "followup"
+    },
+    {
+      "id": "R6",
+      "text": "Stored customer data must be encrypted",
+      "type": "security",
+      "speaker": "Client_Security_01",
+      "turn": 50,
+      "quote": "We mandate that any customer data that is stored must be protected via encryption. It's non-negotiable for us.",
+      "source": "model"
+    },
+    {
+      "id": "R8",
+      "text": "The dashboard must load within three seconds",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 66,
+      "quote": "From an analyst's perspective, if they are jumping into the monitoring panel, I expect the main dashboard to be ready to use within three seconds. If it takes longer than that, people start ignoring the alerts out of frustration.",
+      "source": "model"
+    },
+    {
+      "id": "R7",
+      "text": "The system must warn when someone signs in from a new country",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 72,
+      "quote": "Yes, one thing. The system must warn when someone signs in from a new country.",
+      "source": "inserted"
+    },
+    {
+      "id": "R9",
+      "text": "The system must let staff report a suspicious email with one click",
+      "type": "usability",
+      "speaker": "Client_Security_01",
+      "turn": 76,
+      "quote": "Basically, we need the system to let staff report a suspicious email with one click, and then it should start showing them the next steps.",
+      "source": "followup"
+    },
+    {
+      "id": "R10",
+      "text": "Each incident must have a timeline of the actions taken",
+      "type": "functional",
+      "speaker": "Client_Security_01",
+      "turn": 82,
+      "quote": "Yes, one thing. Each incident must have a timeline of the actions taken.",
+      "source": "inserted"
+    },
+    {
+      "id": "R11",
+      "text": "The system must lose no more than one hour of data",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 103,
+      "quote": "We absolutely have a hard limit on how much data we can afford to lose. If we have to roll back and we lose more than one hour of transactional data, that's unacceptable for us.",
+      "source": "model"
+    },
+    {
+      "id": "R12",
+      "text": "The core service must be restored within four hours",
+      "type": "performance",
+      "speaker": "Client_Security_01",
+      "turn": 105,
+      "quote": "Yes, there is a critical target for service resumption. We need the main business functions to be completely back online and stable within four hours of identifying the incident.",
+      "source": "model"
+    }
+  ],
+  "missing": []
+}
